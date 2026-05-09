@@ -1,0 +1,25 @@
+# Core LLM & Agent Framework
+langchain==0.3.7
+langchain-community==0.3.5
+langchain-groq==0.2.1
+langchain-huggingface==0.1.2
+
+# LLM Provider (Free)
+groq==0.11.0
+
+# Embeddings (Local, Free)
+sentence-transformers==3.3.1
+
+# Vector Database (Local, Free)
+chromadb==0.5.20
+
+# Document Loaders
+pypdf==5.1.0
+pandas==2.2.3
+
+# UI
+streamlit==1.40.1
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.67.1

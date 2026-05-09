@@ -1,0 +1,28 @@
+The Agentic RAG System Project
+
+Project Overview:
+This is an AI-powered chatbot system designed for an internship assignment.
+The system uses Retrieval-Augmented Generation to answer questions based on documents.
+
+Key Features:
+1. The system supports three document formats: PDF, TXT, and CSV files.
+2. It uses ChromaDB as the vector database for storing embeddings.
+3. The LLM used is Llama 3.3 70B, accessed via the free Groq API.
+4. Embeddings are generated locally using sentence-transformers all-MiniLM-L6-v2 model.
+
+Technical Details:
+The chunk size is set to 800 characters with 100 character overlap.
+The similarity threshold for retrieval is 0.3.
+The temperature setting for the LLM is 0.1 to minimize hallucinations.
+
+Author Information:
+The project was built by Bobby, an internship candidate in 2026.
+The candidate's preferred programming language is Python.
+The system was designed to be modular and well-structured.
+
+Anti-Hallucination Strategy:
+The system has 4 layers of protection against hallucinations:
+First, similarity threshold filtering rejects irrelevant chunks.
+Second, the agent refuses to answer when no context is found.
+Third, a strict system prompt forces the LLM to use only provided context.
+Fourth, a low temperature setting keeps responses factual.
